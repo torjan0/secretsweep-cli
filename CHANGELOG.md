@@ -2,6 +2,12 @@
 
 CLI entries only. The full product changelog is at https://secretsweep.com/changelog.
 
+## 0.5.0 (2026-12-21)
+
+- The CLI now includes 644 detection rules for local scans.
+- `doctor workstation` and `doctor mcp` now report long credentials, including RSA private keys.
+- `secretsweep-cli --help` now lists `doctor mcp` alongside `doctor workstation`.
+
 ## 0.4.0 (2026-09-07)
 
 - `secretsweep-cli doctor workstation` now finds plaintext credentials, unencrypted keys, and exposed credential files locally.

@@ -15,7 +15,7 @@ The installer picks the archive for your platform, verifies its SHA-256 checksum
 Each version has five archives, served from `https://get.secretsweep.com/cli/<version>/`: Linux (amd64, arm64) and macOS (amd64, arm64) as `.tar.gz`, Windows (amd64) as `.zip`. Verify before extracting:
 
 ```sh
-VERSION=0.4.0
+VERSION=0.5.0
 BASE=https://get.secretsweep.com/cli/$VERSION
 curl -fsSLO "$BASE/secretsweep-cli_${VERSION}_linux_amd64.tar.gz"
 curl -fsSLO "$BASE/secretsweep-cli_${VERSION}_linux_amd64.tar.gz.sha256"
